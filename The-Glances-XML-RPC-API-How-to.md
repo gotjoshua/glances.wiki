@@ -16,15 +16,15 @@ Implementation example using the Python xmlrpclib:
 
 Connect to the XMLRPC server:
 
-    In [1]: import xmlrpclib
+ In[1]: `import xmlrpclib`
 
-    In [2]: s = xmlrpclib.ServerProxy('http://localhost:61209')
+ In[2]: `s = xmlrpclib.ServerProxy('http://localhost:61209')`
 
 List all the availables plugins on the server side:
 
-    In [5]: s.getAllPlugins()
+ In[5]: `s.getAllPlugins()`
 
-    Out[5]:
+Out[5]:
 
 ```js
 [
@@ -55,7 +55,7 @@ List all the availables plugins on the server side:
 
 Get all the stats in a single dictionnary:
 
-    In [8]: s.getAll()
+ In[8]: `s.getAll()`
 
 Out[8]:
 
@@ -359,7 +359,7 @@ Out[8]:
 
 Get all the limits set by the server:
 
-    In [9]: s.getAllLimits()
+ In[9]: `s.getAllLimits()`
 
 Out[9]:
 
@@ -369,7 +369,7 @@ Out[9]:
 
 Get all the plugins views (usefull to display stats with alert):
 
-    In [9]: s.getAllViews()
+ In[9]: `s.getAllViews()`
 
 Out[9]:
 
@@ -379,7 +379,7 @@ Out[9]:
 
 Get the monitored process list
 
-    In [13]: s.getAllMonitored()
+ In[13]: `s.getAllMonitored()`
 
 Out[13]:
 
@@ -408,7 +408,7 @@ Out[13]:
 
 Get system information:
 
-    In [32]: s.getSystem()
+ In[32]: `s.getSystem()`
 
 Out[32]:
 
@@ -424,7 +424,7 @@ Out[32]:
 
 Get CPU stats
 
-    In [34]: s.getCpu()
+ In[34]: `s.getCpu()`
 
 Out[34]:
 
@@ -445,7 +445,7 @@ Out[34]:
 
 Get CPU stats (per CPU core)
 
-    In [35]: s.getPerCpu()
+ In[35]: `s.getPerCpu()`
 
 Out[35]:
 
@@ -496,7 +496,7 @@ Out[35]:
 
 Get the number of physival and logical core:
 
-    In [36]: s.getCore()
+ In[36]: `s.getCore()`
 
 Out[36]:
 
@@ -506,7 +506,7 @@ Out[36]:
 
 Get load stats:
 
-    In [37]: s.getLoad()
+ In[37]: `s.getLoad()`
 
 Out[37]:
 
@@ -516,7 +516,7 @@ Out[37]:
 
 Get mem (aka RAM) stats:
 
-    In [38]: s.getMem()
+ In[38]: `s.getMem()`
 
 Out[38]:
 
@@ -536,7 +536,7 @@ Out[38]:
 
 Get swap stats:
 
-    In [39]: s.getMemSwap()
+ In[39]: `s.getMemSwap()`
 
 Out[39]:
 
@@ -553,7 +553,7 @@ Out[39]:
 
 Get network interfaces stats
 
-    In [48]: s.getNetwork()
+ In[48]: `s.getNetwork()`
 
 Out[48]:
 
@@ -594,7 +594,7 @@ Out[48]:
 
 Get disk IO stats:
 
-    In [49]: s.getDiskIO()
+ In[49]: `s.getDiskIO()`
 
 Out[49]:
 
@@ -623,7 +623,7 @@ Out[49]:
 
 Get file system stats:
 
-    In [50]: s.getFs()
+ In[50]: `s.getFs()`
 
 Out[50]:
 
@@ -650,7 +650,7 @@ Out[50]:
 
 Get sensors stats:
 
-    In [51]: s.getSensors()
+ In[51]: `s.getSensors()`
 
 Out[51]:
 
@@ -691,7 +691,7 @@ Out[51]:
 
 Get processes summary:
 
-    In [52]: s.getProcessCount()
+ In[52]: `s.getProcessCount()`
 
 Out[52]:
 
@@ -701,7 +701,7 @@ Out[52]:
 
 Get monitored system stats:
 
-    In [53]: s.getMonitor()
+ In[53]: `s.getMonitor()`
 
 Out[53]:
 
@@ -730,7 +730,7 @@ Out[53]:
 
 Get full processlist:
 
-    In [54]: s.getProcessList()
+ In[54]: `s.getProcessList()`
 
 Out[54]:
 
@@ -767,7 +767,7 @@ Out[54]:
 
 Get server date:
 
-    In [55]: s.getNow()
+ In[55]: `s.getNow()`
 
 Out[55]:
 
@@ -777,7 +777,7 @@ Out[55]:
 
 Get server uptime:
 
-    In [56]: s.getUptime()
+ In[56]: `s.getUptime()`
 
 Out[56]:
 
@@ -787,7 +787,7 @@ Out[56]:
 
 Get server PsUtil version number:
 
-    In [59]: s.getPsUtilVersion()
+ In[59]: `s.getPsUtilVersion()`
 
 Out[59]:
 
@@ -797,7 +797,7 @@ Out[59]:
 
 Get views (layout) for the CPU plugin:
 
-    In [60]: s.getViewsCpu()
+ In[60]: `s.getViewsCpu()`
 
 Out[60]:
 
