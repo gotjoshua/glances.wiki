@@ -20,12 +20,12 @@ Connect to the XMLRPC server:
 
  In[2]: `s = xmlrpclib.ServerProxy('http://localhost:61209')`
 
-List all the availables plugins on the server side:
+List all the available plugins on the server side:
 
- In[5]: `s.getAllPlugins()`
+ <details>
+<summary>In[5]: `s.getAllPlugins()`</summary>
 
 Out[5]:
-
 ```js
 [
   "load",
@@ -52,13 +52,13 @@ Out[5]:
   "cpu"
 ];
 ```
+</details>
+Get all the stats in a single dictionary:
 
-Get all the stats in a single dictionnary:
-
- In[8]: `s.getAll()`
+ <details>
+<summary>In[8]: `s.getAll()`</summary>
 
 Out[8]:
-
 ```js
 {
   "load":{
@@ -356,10 +356,11 @@ Out[8]:
   "help":null
 }
 ```
-
+</details>
 Get all the limits set by the server:
 
- In[9]: `s.getAllLimits()`
+ <details>
+<summary>In[9]: `s.getAllLimits()`</summary>
 
 Out[9]:
 
@@ -476,10 +477,11 @@ Out[9]:
   }
 }
 ```
+</details>
+Get all the plugins views (useful to display stats with alert):
 
-Get all the plugins views (usefull to display stats with alert):
-
- In[9]: `s.getAllViews()`
+ <details>
+<summary>In[9]: `s.getAllViews()`</summary>
 
 Out[9]:
 
@@ -1266,11 +1268,13 @@ Out[9]:
       "splittable":false
     }
   }
-}```
-
+}
+```
+</details>
 Get the monitored process list
 
- In[13]: `s.getAllMonitored()`
+ <details>
+<summary>In[13]: `s.getAllMonitored()`</summary>
 
 Out[13]:
 
@@ -1296,10 +1300,11 @@ Out[13]:
   }
 ];
 ```
-
+</details>
 Get system information:
 
- In[32]: `s.getSystem()`
+ <details>
+<summary>In[32]: `s.getSystem()`</summary>
 
 Out[32]:
 
@@ -1312,10 +1317,11 @@ Out[32]:
   "os_version":"3.13.0-24-generic"
 }
 ```
-
+</details>
 Get CPU stats
 
- In[34]: `s.getCpu()`
+ <details>
+<summary>In[34]: `s.getCpu()`</summary>
 
 Out[34]:
 
@@ -1333,10 +1339,11 @@ Out[34]:
   "nice":0.0
 }
 ```
-
+</details>
 Get CPU stats (per CPU core)
 
- In[35]: `s.getPerCpu()`
+ <details>
+<summary>In[35]: `s.getPerCpu()`</summary>
 
 Out[35]:
 
@@ -1384,13 +1391,12 @@ Out[35]:
   }
 ];
 ```
-
-Get the number of physival and logical core:
+</details>
+Get the number of physical and logical core:
 
  In[36]: `s.getCore()`
 
 Out[36]:
-
 ```js
 {"phys": 1, "log": 4}
 ```
@@ -1400,14 +1406,14 @@ Get load stats:
  In[37]: `s.getLoad()`
 
 Out[37]:
-
 ```js
 {"cpucore": 4, "min1": 0.05, "min5": 0.14, "min15": 0.22}
 ```
 
 Get mem (aka RAM) stats:
 
- In[38]: `s.getMem()`
+ <details>
+<summary>In[38]: `s.getMem()`</summary>
 
 Out[38]:
 
@@ -1424,10 +1430,11 @@ Out[38]:
   "buffers":183599104
 }
 ```
-
+</details>
 Get swap stats:
 
- In[39]: `s.getMemSwap()`
+ <details>
+<summary>In[39]: `s.getMemSwap()`</summary>
 
 Out[39]:
 
@@ -1441,10 +1448,11 @@ Out[39]:
   "sin":5455872
 }
 ```
-
+</details>
 Get network interfaces stats
 
- In[48]: `s.getNetwork()`
+ <details>
+<summary>In[48]: `s.getNetwork()`</summary>
 
 Out[48]:
 
@@ -1482,10 +1490,11 @@ Out[48]:
   }
 ];
 ```
-
+</details>
 Get disk IO stats:
 
- In[49]: `s.getDiskIO()`
+ <details>
+<summary>In[49]: `s.getDiskIO()`</summary>
 
 Out[49]:
 
@@ -1511,10 +1520,11 @@ Out[49]:
   }
 ];
 ```
-
+</details>
 Get file system stats:
 
- In[50]: `s.getFs()`
+ <details>
+<summary>In[50]: `s.getFs()`</summary>
 
 Out[50]:
 
@@ -1538,10 +1548,11 @@ Out[50]:
   }
 ];
 ```
-
+</details>
 Get sensors stats:
 
- In[51]: `s.getSensors()`
+ <details>
+<summary>In[51]: `s.getSensors()`</summary>
 
 Out[51]:
 
@@ -1579,20 +1590,22 @@ Out[51]:
   }
 ];
 ```
-
+</details>
 Get processes summary:
 
- In[52]: `s.getProcessCount()`
+ <details>
+<summary>In[52]: `s.getProcessCount()`</summary>
 
 Out[52]:
 
 ```js
 {"zombie": 2, "running": 1, "total": 228, "thread": 569, "sleeping": 226}
 ```
-
+</details>
 Get monitored system stats:
 
- In[53]: `s.getMonitor()`
+ <details>
+<summary>In[53]: `s.getMonitor()`</summary>
 
 Out[53]:
 
@@ -1618,10 +1631,11 @@ Out[53]:
   }
 ];
 ```
-
+</details>
 Get full processlist:
 
- In[54]: `s.getProcessList()`
+ <details>
+<summary>In[54]: `s.getProcessList()`</summary>
 
 Out[54]:
 
@@ -1655,7 +1669,7 @@ Out[54]:
   }
 ]
 ```
-
+</details>
 Get server date:
 
  In[55]: `s.getNow()`
@@ -1688,7 +1702,8 @@ Out[59]:
 
 Get views (layout) for the CPU plugin:
 
- In[60]: `s.getViewsCpu()`
+ <details>
+<summary>In[60]: `s.getViewsCpu()`</summary>
 
 Out[60]:
 
@@ -1798,3 +1813,4 @@ Out[60]:
   }
 }
 ```
+</details>
